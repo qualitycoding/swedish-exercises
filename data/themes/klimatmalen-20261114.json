@@ -1,0 +1,477 @@
+{
+  "id": "klimatmalen-20261114",
+  "title": "Sverige längre från klimatmålen",
+  "short": "Klimatmålen",
+  "dateLabel": "14 november 2026",
+  "level": "B1–B2",
+  "summary": "Regeringens övergångsbudget visar att Sverige har fått längre till klimatmålen. Elektrifieringen går långsammare än man räknat med.",
+  "sources": [
+    {
+      "title": "SVT: Regeringens mörka facit – Sverige längre från att nå klimatmålen (12 november 2026)",
+      "url": "https://www.svt.se/nyheter/inrikes/regeringens-morka-facit-sverige-langre-fran-att-na-klimatmalen"
+    },
+    {
+      "title": "Sejfer: Regeringens bedömning – Sverige allt längre från klimatmålen (12 november 2026)",
+      "url": "https://www.sejfer.se/nyheter/nyheter/2026/11/12/sverige-langre-fran-klimatmalen/"
+    },
+    {
+      "title": "GP/TT: Gapet för att nå klimatmålen växer (13 november 2026)",
+      "url": "https://www.gp.se/ekonomi/gapet-for-att-na-klimatmalen-vaxer.782d46b5-464b-52dd-b7ba-3609529d3caf"
+    },
+    {
+      "title": "Regeringen: Principer för en övergångsbudget (27 oktober 2026)",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/10/principer-for-en-overgangsbudget/"
+    },
+    {
+      "title": "Regeringen: Presentation av budgetpropositionen för 2027 (9 november 2026)",
+      "url": "https://www.regeringen.se/pressmeddelanden/2026/11/presentation-av-budgetpropositionen-for-2027/"
+    }
+  ],
+  "exercises": {
+    "lasa": {
+      "title": "Längre kvar till målen",
+      "intro": "Läs texten. Tryck på de understrukna orden för förklaringar. Svara sedan på frågorna.",
+      "text": [
+        "Sverige har fått längre till sina klimatmål. Det framgår av regeringens [[övergångsbudget|en budget som regeringen lämnar när ingen ny regering har tillträtt]], som presenterades torsdagen den 12 november. Redan för ett år sedan bedömde regeringen att Sverige såg ut att missa alla klimatmål som riksdagen har beslutat om. Nu har [[avståndet|hur långt det är kvar]] till målen ökat ytterligare.",
+        "Budgeten kallas övergångsbudget eftersom Sverige ännu inte har fått någon ny regering efter valet. Huvudregeln är att statens utgifter ligger kvar på ungefär samma nivå som 2026, tills en ny regering och riksdagen gör ändringar.",
+        "Sverige har två viktiga klimatmål. Det ena gäller år 2030. Det andra gäller år 2045, då Sverige ska ha [[nettonollutsläpp|lika lite utsläpp av växthusgaser som det som tas upp eller tas bort]]. Regeringen har kallat 2045-målet det viktigaste.",
+        "Till 2030-målet saknas nu 7,6 miljoner ton [[koldioxidekvivalenter|ett mått där alla växthusgaser räknas om till samma effekt som koldioxid]]. Det är 2 miljoner ton mer än i förra årets bedömning. Även [[gapet|skillnaden, det som saknas]] till 2045-målet har vuxit, med 1,6 miljoner ton.",
+        "Varför har det blivit så? Enligt Finansdepartementet går [[elektrifieringen|övergången från bensin och diesel till el]] långsammare än man räknat med. Det gäller vägtrafiken, arbetsmaskinerna och industrin. De [[tillfälliga|som bara gäller en kort tid]] skattesänkningarna på bensin och diesel har också gett något högre utsläpp. Sänkningarna upphör vid årsskiftet.",
+        "Finansminister Elisabeth Svantesson (M) säger att arbetet med elektrifiering och andra utsläppsminskningar ska fortsätta, och att regeringen redan gör mycket. Under valrörelsen kritiserade Centerpartiet regeringens klimatpolitik. Svantesson ser [[beröringspunkter|frågor där man tycker likadant]] mellan Moderaterna och Centerpartiet i klimatfrågorna. Hon ville däremot inte kommentera förhandlingarna om en ny regering.",
+        "Så kan det låta i fikarummet (påhittat exempel): – Har du sett? Vi ligger ännu längre efter med klimatmålen. – [[Seriöst|på riktigt? (från engelskans seriously)|slang]]? Jag trodde att alla skulle [[köra el|köra elbil|vardagligt]] vid det här laget. – Inte jag. Min gamla [[kärra|bil|vardagligt]] går fortfarande på bensin. – Men skattesänkningen på bensin tar ju slut vid nyår. – Ja, ja. Jag får väl [[bita i det sura äpplet|göra något tråkigt som man inte kan undvika|idiom]] och börja cykla till jobbet. – Du? [[Det tror jag när jag ser det|jag tror inte på det förrän det händer|idiom]]! – [[Lugn|ta det lugnt, ingen fara|vardagligt]], det är [[sjukt|väldigt, jättemycket|slang]] nyttigt, har jag hört."
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "När presenterades övergångsbudgeten?",
+          "options": [
+            "Torsdagen den 12 november",
+            "På valdagen",
+            "Den 1 januari",
+            "I juni"
+          ],
+          "answer": 0,
+          "explain": "Budgeten presenterades torsdagen den 12 november."
+        },
+        {
+          "type": "mc",
+          "q": "Varför kallas budgeten en övergångsbudget?",
+          "options": [
+            "Den gäller bara för klimatet",
+            "Sverige har ännu ingen ny regering efter valet",
+            "Den är skriven av EU",
+            "Den gäller bara i december"
+          ],
+          "answer": 1,
+          "explain": "Ingen ny regering har tillträtt efter valet."
+        },
+        {
+          "type": "tf",
+          "q": "Enligt regeringen har avståndet till klimatmålen minskat.",
+          "answer": false,
+          "explain": "Avståndet har ökat. Sverige har fått längre till målen."
+        },
+        {
+          "type": "mc",
+          "q": "Hur mycket saknas till 2030-målet?",
+          "options": [
+            "1,6 miljoner ton",
+            "2 miljoner ton",
+            "7,6 miljoner ton",
+            "45 miljoner ton"
+          ],
+          "answer": 2,
+          "explain": "7,6 miljoner ton, vilket är 2 miljoner ton mer än förra året."
+        },
+        {
+          "type": "mc",
+          "q": "Vilket mål har regeringen kallat det viktigaste?",
+          "options": [
+            "2030-målet",
+            "2045-målet",
+            "Målet för vägtrafiken",
+            "Budgetmålet"
+          ],
+          "answer": 1,
+          "explain": "2045-målet, då Sverige ska ha nettonollutsläpp."
+        },
+        {
+          "type": "tf",
+          "q": "Enligt Finansdepartementet går elektrifieringen långsammare än man räknat med.",
+          "answer": true,
+          "explain": "Det gäller vägtrafiken, arbetsmaskinerna och industrin."
+        },
+        {
+          "type": "mc",
+          "q": "Vad händer med skattesänkningarna på bensin och diesel?",
+          "options": [
+            "De blir större",
+            "De upphör vid årsskiftet",
+            "De gäller för alltid",
+            "De gäller bara elbilar"
+          ],
+          "answer": 1,
+          "explain": "Sänkningarna är tillfälliga och upphör vid årsskiftet."
+        },
+        {
+          "type": "tf",
+          "q": "Elisabeth Svantesson berättade vad partierna förhandlar om.",
+          "answer": false,
+          "explain": "Hon ville inte kommentera förhandlingarna om en ny regering."
+        },
+        {
+          "type": "mc",
+          "q": "I fikarummet: vad betyder ”Seriöst?”?",
+          "options": [
+            "Är du arg?",
+            "På riktigt?",
+            "Är det dyrt?",
+            "Vad roligt!"
+          ],
+          "answer": 1,
+          "explain": "”Seriöst” är slang och betyder ungefär ”på riktigt?”."
+        },
+        {
+          "type": "mc",
+          "q": "Vad betyder ”bita i det sura äpplet”?",
+          "options": [
+            "Äta frukt till fikat",
+            "Göra något tråkigt som man inte kan undvika",
+            "Bli sur på någon",
+            "Köpa en ny bil"
+          ],
+          "answer": 1,
+          "explain": "Ett idiom: man gör något jobbigt som måste göras."
+        }
+      ]
+    },
+    "lyssna": {
+      "title": "Miljöminuten: klimatmålen",
+      "intro": "Lyssna på miljöinslaget. Spela gärna upp en del i taget. Inslaget är skrivet för övningen och läses upp av webbläsarens röst.",
+      "vocab": [
+        "[[utsläpp|gaser som släpps ut i luften, till exempel koldioxid]]",
+        "[[årsskiftet|när ett år slutar och nästa börjar]]",
+        "[[kollektivt|med buss, tåg eller tunnelbana]]"
+      ],
+      "script": [
+        "Hej och välkommen till Miljöminuten! I dag handlar det om Sveriges klimatmål och ett nytt besked från regeringen.",
+        "Den tolfte november lämnade regeringen sin budget för nästa år. Det är en övergångsbudget, eftersom Sverige fortfarande väntar på en ny regering efter valet.",
+        "I budgeten finns en bedömning av klimatet. Den visar att Sverige har fått längre till målen. Till målet för år tjugotrettio saknas nu sju komma sex miljoner ton. Det är två miljoner ton mer än för ett år sedan.",
+        "År tjugofyrtiofem ska Sverige ha nettonollutsläpp. Även till det målet har gapet vuxit.",
+        "Vad beror det på? Enligt Finansdepartementet går övergången till el långsammare än man trodde, både på vägarna, i arbetsmaskiner och i industrin. Dessutom har lägre skatt på bensin och diesel gett lite högre utsläpp. Den skattesänkningen tar slut vid årsskiftet.",
+        "Finansministern säger att arbetet med att minska utsläppen ska fortsätta.",
+        "Och vad kan du själv göra? Ett tips: åk kollektivt eller cykla när det går, särskilt korta sträckor. Det var allt för i dag. Hej då!"
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "Vad heter programmet?",
+          "options": [
+            "Miljöminuten",
+            "Kulturkollen",
+            "Ekot",
+            "Klimatpodden"
+          ],
+          "answer": 0,
+          "explain": "Programmet heter Miljöminuten."
+        },
+        {
+          "type": "mc",
+          "q": "När lämnade regeringen sin budget?",
+          "options": [
+            "Den första november",
+            "Den tolfte november",
+            "På nyårsafton",
+            "Förra sommaren"
+          ],
+          "answer": 1,
+          "explain": "Den tolfte november."
+        },
+        {
+          "type": "tf",
+          "q": "Sverige har redan fått en ny regering efter valet.",
+          "answer": false,
+          "explain": "Sverige väntar fortfarande på en ny regering."
+        },
+        {
+          "type": "mc",
+          "q": "Hur mycket har gapet till målet för år tjugotrettio vuxit på ett år?",
+          "options": [
+            "Med en halv miljon ton",
+            "Med två miljoner ton",
+            "Med tio miljoner ton",
+            "Det har inte vuxit"
+          ],
+          "answer": 1,
+          "explain": "Gapet är två miljoner ton större än för ett år sedan."
+        },
+        {
+          "type": "mc",
+          "q": "Vad ska Sverige ha år tjugofyrtiofem?",
+          "options": [
+            "Bara elbilar",
+            "Nettonollutsläpp",
+            "En ny budget",
+            "Lägre skatt på bensin"
+          ],
+          "answer": 1,
+          "explain": "Målet är nettonollutsläpp år tjugofyrtiofem."
+        },
+        {
+          "type": "tf",
+          "q": "Övergången till el går snabbare än man trodde.",
+          "answer": false,
+          "explain": "Den går långsammare än man trodde."
+        },
+        {
+          "type": "tf",
+          "q": "Skattesänkningen på bensin och diesel tar slut vid årsskiftet.",
+          "answer": true,
+          "explain": "Den tar slut vid årsskiftet."
+        },
+        {
+          "type": "mc",
+          "q": "Vilket tips ger inslaget?",
+          "options": [
+            "Köp en ny bil",
+            "Åk kollektivt eller cykla när det går",
+            "Tanka innan nyår",
+            "Stanna hemma hela vintern"
+          ],
+          "answer": 1,
+          "explain": "Åk kollektivt eller cykla, särskilt korta sträckor."
+        },
+        {
+          "type": "dictation",
+          "text": "Sverige har fått längre till klimatmålen."
+        },
+        {
+          "type": "dictation",
+          "text": "Arbetet med att minska utsläppen ska fortsätta."
+        }
+      ]
+    },
+    "skriva": {
+      "title": "Skriv om klimatmålen",
+      "intro": "Böj orden, bygg meningar och översätt. Tänk på verbformerna och ordföljden.",
+      "tasks": [
+        {
+          "type": "gap",
+          "q": "Avståndet till klimatmålen har ___ (öka) det senaste året.",
+          "hint": "Supinum.",
+          "accept": [
+            "ökat"
+          ],
+          "explain": "öka – ökade – har ökat"
+        },
+        {
+          "type": "gap",
+          "q": "Regeringen ___ (presentera) budgeten i torsdags.",
+          "hint": "Preteritum (dåtid).",
+          "accept": [
+            "presenterade"
+          ],
+          "explain": "presentera – presenterade – har presenterat"
+        },
+        {
+          "type": "gap",
+          "q": "Elektrifieringen går ___ (långsam) än man trodde.",
+          "hint": "Komparativ.",
+          "accept": [
+            "långsammare"
+          ],
+          "explain": "långsam – långsammare – långsammast"
+        },
+        {
+          "type": "gap",
+          "q": "Sverige har två ___ (viktig) klimatmål.",
+          "hint": "Plural.",
+          "accept": [
+            "viktiga"
+          ],
+          "explain": "ett viktigt mål – två viktiga mål"
+        },
+        {
+          "type": "order",
+          "en": "At the turn of the year the tax cut ends.",
+          "accept": [
+            "Vid årsskiftet tar skattesänkningen slut."
+          ],
+          "explain": "Tidsuttryck först → verbet på plats två (V2). Partikeln ”slut” kommer sist."
+        },
+        {
+          "type": "order",
+          "en": "The finance minister did not want to comment on the negotiations.",
+          "accept": [
+            "Finansministern ville inte kommentera förhandlingarna."
+          ],
+          "explain": "Subjekt – verb – ”inte” – infinitiv – objekt."
+        },
+        {
+          "type": "order",
+          "en": "Tomorrow I will cycle to work.",
+          "accept": [
+            "I morgon cyklar jag till jobbet."
+          ],
+          "explain": "Tidsuttryck först → verbet före subjektet."
+        },
+        {
+          "type": "translate",
+          "en": "Sweden is missing its climate goals.",
+          "keywords": [
+            [
+              "sverige"
+            ],
+            [
+              "missar",
+              "når inte",
+              "klarar inte"
+            ],
+            [
+              "klimatmål"
+            ]
+          ],
+          "model": "Sverige missar sina klimatmål."
+        },
+        {
+          "type": "translate",
+          "en": "Electrification is going slowly.",
+          "keywords": [
+            [
+              "elektrifiering"
+            ],
+            [
+              "går"
+            ],
+            [
+              "långsam",
+              "sakta"
+            ]
+          ],
+          "model": "Elektrifieringen går långsamt."
+        },
+        {
+          "type": "translate",
+          "en": "The emissions must decrease.",
+          "keywords": [
+            [
+              "utsläpp"
+            ],
+            [
+              "måste"
+            ],
+            [
+              "minska"
+            ]
+          ],
+          "model": "Utsläppen måste minska."
+        }
+      ],
+      "free": {
+        "prompt": "Skriv ett sms till en vän (50–80 ord). Berätta hur du tar dig till jobbet eller skolan – bil, buss, tåg, cykel eller till fots – och om du kan tänka dig att ändra något. Varför eller varför inte?",
+        "words": "50–80",
+        "checklist": [
+          "Använd ”eftersom” för att förklara varför.",
+          "Använd minst en komparativ (snabbare, billigare, längre …).",
+          "Testa ett slangord, t.ex. [[seriöst|på riktigt|slang]] – det passar i ett sms till en vän men inte i en debattartikel.",
+          "Avsluta med en fråga till din vän."
+        ],
+        "model": "Hej! Jag kör fortfarande min gamla kärra till jobbet, eftersom bussen tar dubbelt så lång tid. Men nu funderar jag på att cykla när det inte snöar. Det är billigare och bättre för klimatet, och jag behöver röra på mig. Seriöst, jag sitter still hela dagarna. Fast i januari får jag nog bita i det sura äpplet och ta bussen. Hur tar du dig till jobbet?"
+      }
+    },
+    "tala": {
+      "title": "Prata om klimatet",
+      "intro": "Läs meningarna högt och svara på frågorna med hela meningar.",
+      "tasks": [
+        {
+          "type": "read",
+          "text": "Sverige har två viktiga klimatmål."
+        },
+        {
+          "type": "read",
+          "text": "Regeringen presenterade en övergångsbudget."
+        },
+        {
+          "type": "read",
+          "text": "Gapet till målen har vuxit."
+        },
+        {
+          "type": "read",
+          "text": "Elektrifieringen går långsammare än väntat."
+        },
+        {
+          "type": "read",
+          "text": "Skattesänkningen tar slut vid årsskiftet."
+        },
+        {
+          "type": "read",
+          "text": "Jag får väl bita i det sura äpplet."
+        },
+        {
+          "type": "respond",
+          "q": "Vad visar regeringens bedömning av klimatmålen?",
+          "hint": "Börja med ”Den visar att …”.",
+          "keywords": [
+            [
+              "längre",
+              "större",
+              "vuxit",
+              "ökat",
+              "missa"
+            ]
+          ],
+          "model": "Den visar att Sverige har fått längre till klimatmålen."
+        },
+        {
+          "type": "respond",
+          "q": "Varför har gapet till målen vuxit?",
+          "hint": "Nämn el och hastigheten.",
+          "keywords": [
+            [
+              "elektrifier",
+              "el",
+              "elbil"
+            ],
+            [
+              "långsam",
+              "sakta"
+            ]
+          ],
+          "model": "Elektrifieringen går långsammare än man trodde."
+        },
+        {
+          "type": "respond",
+          "q": "Hur tar du dig till jobbet eller skolan?",
+          "hint": "Börja med ”Jag …” och ett verb som cyklar, åker, kör eller går.",
+          "keywords": [
+            [
+              "jag"
+            ],
+            [
+              "cyklar",
+              "åker",
+              "kör",
+              "går",
+              "tar"
+            ]
+          ],
+          "model": "Jag cyklar till jobbet."
+        },
+        {
+          "type": "respond",
+          "q": "Vad betyder ”bita i det sura äpplet”?",
+          "hint": "Förklara med ”att man måste …”.",
+          "keywords": [
+            [
+              "tråkig",
+              "jobbig",
+              "måste",
+              "undvika"
+            ]
+          ],
+          "model": "Det betyder att man måste göra något tråkigt."
+        }
+      ]
+    }
+  }
+}
