@@ -1,0 +1,465 @@
+{
+  "id": "influensa-20261125",
+  "title": "Influensan har kommit tidigt i år",
+  "short": "Influensan",
+  "dateLabel": "25 november 2026",
+  "level": "B1–B2",
+  "summary": "Folkhälsomyndigheten meddelar att influensasäsongen har börjat tidigare än vanligt. Rådet är att stanna hemma vid sjukdom, och riskgrupper uppmanas att vaccinera sig.",
+  "sources": [
+    {
+      "title": "Folkhälsomyndigheten: Tidig influensasäsong i år (19 november 2026)",
+      "url": "https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2026/november/tidig-influensasasong-i-ar/"
+    },
+    {
+      "title": "GP: Influensasäsongen är här – även covid-19 ökar (19 november 2026)",
+      "url": "https://www.gp.se/nyheter/sverige/fhm-influensasasongen-ar-har.2305b55c-eb3c-55c7-a74d-2498aafda51c"
+    },
+    {
+      "title": "SVT Nyheter Öst: Tidig influensa kan hota julfirandet: ”Stanna hemma” (23 november 2026)",
+      "url": "https://www.svt.se/nyheter/lokalt/ost/tidig-influensa-kan-hota-julfirandet-stanna-hemma"
+    },
+    {
+      "title": "Folkhälsomyndigheten: Nu startar vaccinationerna mot influensa och covid-19 (2 november 2026)",
+      "url": "https://www.folkhalsomyndigheten.se/nyheter-och-press/nyhetsarkiv/2026/november/nu-startar-vaccinationerna-mot-influensa-och-covid-19/"
+    }
+  ],
+  "exercises": {
+    "lasa": {
+      "title": "En tidig influensasäsong",
+      "intro": "Läs texten. Tryck på de understrukna orden för förklaringar. Svara sedan på frågorna.",
+      "text": [
+        "Influensan har kommit tidigt till Sverige i år. Det meddelade Folkhälsomyndigheten torsdagen den 19 november. [[Smittspridningen|hur snabbt en sjukdom går från person till person]] har ökat så mycket att den har passerat [[tröskelvärdet|gränsen som måste passeras]] för när en [[epidemi|när en sjukdom sprids till många människor samtidigt]] räknas som startad.",
+        "Statsepidemiolog Anders Johansson säger att det är en tidig start. Vanligtvis brukar [[toppen|den tid när flest personer är sjuka]] komma under julhelgen och vid årsskiftet. Men han säger också att man får se hur säsongen utvecklas.",
+        "Än så länge är det influensa A som [[dominerar|är vanligast]]. Enligt myndigheten finns det en ny variant av viruset, och den kan ha bidragit till den tidiga starten. Även covid-19 ökar i samhället just nu.",
+        "Vaccinet mot influensa skyddar mot tre olika sorters influensavirus. Både det och vaccinet mot covid-19 har [[uppdaterats|gjorts om och anpassats till nya virus]] inför säsongen. Enligt Folkhälsomyndigheten är skyddet gott även mot den nya varianten, och det finns gott om vaccin. Personer i [[riskgrupper|grupper som lättare blir allvarligt sjuka, till exempel äldre]] uppmanas att vaccinera sig.",
+        "Epidemiologen AnnaSara Carnahan säger att [[symtomen|tecknen på att man är sjuk]] kan variera, från en mild förkylning till feber och ont i kroppen. Myndighetens råd är enkelt: stanna hemma när du är sjuk, och undvik att träffa personer som riskerar att bli allvarligt sjuka.",
+        "Så kan det låta i fikarummet (påhittat exempel): – Var är Sara i dag? – Hemma och [[däckad|helt slut, sjuk och utan ork|slang]]. Influensan, tror jag. – Redan? Den brukar ju komma kring jul. – Inte i år, sa de på nyheterna. – Usch. Jag har själv [[snorat|haft snuva|vardagligt]] i två dagar. – Då borde du [[dra hem|gå hem|vardagligt]]! – Okej, jag ska [[ta det säkra före det osäkra|hellre vara försiktig än ta en risk|idiom]] och jobba hemifrån i morgon. – Bra. Själv har jag klarat mig, [[peppar, peppar, ta i trä|sägs för att man inte vill förstöra sin tur|idiom]]. – [[Typ|ungefär, nästan|slang]] alla här har varit förkylda, så vi får se hur länge."
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "När meddelade Folkhälsomyndigheten att influensasäsongen har börjat?",
+          "options": [
+            "Torsdagen den 19 november",
+            "På julafton",
+            "Den 1 januari",
+            "I september"
+          ],
+          "answer": 0,
+          "explain": "Myndigheten meddelade det torsdagen den 19 november."
+        },
+        {
+          "type": "tf",
+          "q": "Influensan har kommit senare än vanligt i år.",
+          "answer": false,
+          "explain": "Den har kommit tidigare än vanligt."
+        },
+        {
+          "type": "mc",
+          "q": "När brukar toppen av influensan komma?",
+          "options": [
+            "Under sommaren",
+            "Under julhelgen och vid årsskiftet",
+            "I oktober",
+            "Vid påsk"
+          ],
+          "answer": 1,
+          "explain": "Toppen brukar komma under julhelgen och vid årsskiftet."
+        },
+        {
+          "type": "mc",
+          "q": "Vilken sorts influensa dominerar än så länge?",
+          "options": [
+            "Influensa B",
+            "Influensa A",
+            "Ingen influensa alls",
+            "Magsjuka"
+          ],
+          "answer": 1,
+          "explain": "Influensa A dominerar än så länge."
+        },
+        {
+          "type": "tf",
+          "q": "En ny variant av viruset kan ha bidragit till den tidiga starten.",
+          "answer": true,
+          "explain": "Enligt myndigheten kan den nya varianten ha bidragit."
+        },
+        {
+          "type": "mc",
+          "q": "Mot hur många sorters influensavirus skyddar vaccinet?",
+          "options": [
+            "Ett",
+            "Två",
+            "Tre",
+            "Tio"
+          ],
+          "answer": 2,
+          "explain": "Vaccinet skyddar mot tre sorters influensavirus."
+        },
+        {
+          "type": "tf",
+          "q": "Enligt Folkhälsomyndigheten skyddar vaccinet dåligt mot den nya varianten.",
+          "answer": false,
+          "explain": "Skyddet bedöms vara gott även mot den nya varianten."
+        },
+        {
+          "type": "mc",
+          "q": "Vad är myndighetens råd till den som är sjuk?",
+          "options": [
+            "Gå till jobbet ändå",
+            "Stanna hemma",
+            "Besöka äldre släktingar",
+            "Resa utomlands"
+          ],
+          "answer": 1,
+          "explain": "Rådet är att stanna hemma när man är sjuk."
+        },
+        {
+          "type": "mc",
+          "q": "I fikarummet: vad betyder att någon är ”däckad”?",
+          "options": [
+            "Glad och pigg",
+            "Helt slut och sjuk",
+            "På semester",
+            "Sen till jobbet"
+          ],
+          "answer": 1,
+          "explain": "”Däckad” är slang för att vara helt slut, till exempel av sjukdom."
+        },
+        {
+          "type": "mc",
+          "q": "Vad betyder ”ta det säkra före det osäkra”?",
+          "options": [
+            "Hellre vara försiktig än ta en risk",
+            "Köpa något dyrt",
+            "Glömma bort något",
+            "Jobba mer än vanligt"
+          ],
+          "answer": 0,
+          "explain": "Ett idiom: man väljer att vara försiktig."
+        }
+      ]
+    },
+    "lyssna": {
+      "title": "Hälsominuten: influensan",
+      "intro": "Lyssna på hälsoinslaget. Spela gärna upp en del i taget. Inslaget är skrivet för övningen och läses upp av webbläsarens röst.",
+      "vocab": [
+        "[[smittan|sjukdomen som sprids mellan människor]]",
+        "[[säsongen|den tid på året när något brukar hända]]",
+        "[[krya på dig|bli frisk snart (sägs till någon som är sjuk)|vardagligt]]"
+      ],
+      "script": [
+        "Hej och välkommen till Hälsominuten! I dag handlar det om influensan, som har kommit tidigt i år.",
+        "Den nittonde november meddelade Folkhälsomyndigheten att influensasäsongen har börjat. Smittan har ökat så mycket att den har passerat gränsen för när en epidemi räknas som startad.",
+        "Statsepidemiologen säger att det är en tidig start. Toppen brukar komma under julhelgen och vid årsskiftet, men man får se hur säsongen utvecklas.",
+        "Än så länge är det mest influensa A. En ny variant av viruset kan ha bidragit till den tidiga starten. Covid-19 ökar också.",
+        "Vaccinet skyddar mot tre sorters influensavirus, och skyddet bedöms vara gott även mot den nya varianten. Det finns gott om vaccin. Tillhör du en riskgrupp är rådet att vaccinera dig.",
+        "Symtomen kan vara allt från en mild förkylning till feber och ont i kroppen.",
+        "Och det viktigaste rådet: stanna hemma när du är sjuk, och undvik att träffa personer som kan bli allvarligt sjuka. Det var allt för i dag. Krya på dig om du är sjuk, och hej då!"
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "Vad heter programmet?",
+          "options": [
+            "Hälsominuten",
+            "Miljöminuten",
+            "Sportkollen",
+            "Ekot"
+          ],
+          "answer": 0,
+          "explain": "Programmet heter Hälsominuten."
+        },
+        {
+          "type": "mc",
+          "q": "När meddelade Folkhälsomyndigheten att säsongen har börjat?",
+          "options": [
+            "Den nittonde november",
+            "Den första december",
+            "På nyårsafton",
+            "I augusti"
+          ],
+          "answer": 0,
+          "explain": "Den nittonde november."
+        },
+        {
+          "type": "tf",
+          "q": "Influensasäsongen har börjat sent i år.",
+          "answer": false,
+          "explain": "Den har börjat tidigt."
+        },
+        {
+          "type": "mc",
+          "q": "När brukar toppen komma?",
+          "options": [
+            "Under julhelgen och vid årsskiftet",
+            "I mars",
+            "Vid midsommar",
+            "I september"
+          ],
+          "answer": 0,
+          "explain": "Under julhelgen och vid årsskiftet."
+        },
+        {
+          "type": "mc",
+          "q": "Vilken influensa är vanligast än så länge?",
+          "options": [
+            "Influensa A",
+            "Influensa B",
+            "Magsjuka",
+            "Ingen influensa"
+          ],
+          "answer": 0,
+          "explain": "Det är mest influensa A."
+        },
+        {
+          "type": "tf",
+          "q": "Covid-19 minskar just nu.",
+          "answer": false,
+          "explain": "Covid-19 ökar också."
+        },
+        {
+          "type": "tf",
+          "q": "Det finns gott om vaccin.",
+          "answer": true,
+          "explain": "Ja, det finns gott om vaccin."
+        },
+        {
+          "type": "mc",
+          "q": "Vad är det viktigaste rådet?",
+          "options": [
+            "Stanna hemma när du är sjuk",
+            "Gå till jobbet som vanligt",
+            "Besök många vänner",
+            "Sluta äta frukt"
+          ],
+          "answer": 0,
+          "explain": "Stanna hemma när du är sjuk."
+        },
+        {
+          "type": "dictation",
+          "text": "Influensan har kommit tidigt i år."
+        },
+        {
+          "type": "dictation",
+          "text": "Stanna hemma när du är sjuk."
+        }
+      ]
+    },
+    "skriva": {
+      "title": "Skriv om influensan",
+      "intro": "Böj orden, bygg meningar och översätt. Tänk på verbformerna och ordföljden.",
+      "tasks": [
+        {
+          "type": "gap",
+          "q": "Influensasäsongen har ___ (börja) tidigt i år.",
+          "hint": "Supinum.",
+          "accept": [
+            "börjat"
+          ],
+          "explain": "börja – började – har börjat"
+        },
+        {
+          "type": "gap",
+          "q": "Folkhälsomyndigheten ___ (meddela) nyheten i torsdags.",
+          "hint": "Preteritum (dåtid).",
+          "accept": [
+            "meddelade"
+          ],
+          "explain": "meddela – meddelade – har meddelat"
+        },
+        {
+          "type": "gap",
+          "q": "Smittspridningen blir ofta ___ (stor) i december.",
+          "hint": "Komparativ.",
+          "accept": [
+            "större"
+          ],
+          "explain": "stor – större – störst"
+        },
+        {
+          "type": "gap",
+          "q": "Många ___ (person) i riskgrupper vaccinerar sig.",
+          "hint": "Plural.",
+          "accept": [
+            "personer"
+          ],
+          "explain": "en person – två personer"
+        },
+        {
+          "type": "order",
+          "en": "In winter many people become ill.",
+          "accept": [
+            "På vintern blir många människor sjuka."
+          ],
+          "explain": "Tidsuttryck först → verbet på plats två (V2)."
+        },
+        {
+          "type": "order",
+          "en": "Today I am staying at home.",
+          "accept": [
+            "I dag stannar jag hemma."
+          ],
+          "explain": "Tidsuttryck först → verbet före subjektet."
+        },
+        {
+          "type": "order",
+          "en": "The vaccine protects against three kinds of influenza virus.",
+          "accept": [
+            "Vaccinet skyddar mot tre sorters influensavirus."
+          ],
+          "explain": "Subjekt – verb – preposition – objekt."
+        },
+        {
+          "type": "translate",
+          "en": "The flu season has started early.",
+          "keywords": [
+            [
+              "influensa"
+            ],
+            [
+              "börjat",
+              "startat",
+              "kommit",
+              "inletts"
+            ],
+            [
+              "tidig"
+            ]
+          ],
+          "model": "Influensasäsongen har börjat tidigt."
+        },
+        {
+          "type": "translate",
+          "en": "Stay at home when you are ill.",
+          "keywords": [
+            [
+              "stanna"
+            ],
+            [
+              "hemma"
+            ],
+            [
+              "sjuk"
+            ]
+          ],
+          "model": "Stanna hemma när du är sjuk."
+        },
+        {
+          "type": "translate",
+          "en": "Influenza is very contagious.",
+          "keywords": [
+            [
+              "influensa"
+            ],
+            [
+              "smitt"
+            ]
+          ],
+          "model": "Influensa är mycket smittsam."
+        }
+      ],
+      "free": {
+        "prompt": "Du är sjuk och kan inte komma till jobbet eller skolan i morgon. Skriv ett meddelande (50–80 ord) till din chef eller lärare. Berätta hur du mår, hur länge du tror att du blir borta och vad du gör med ditt arbete.",
+        "words": "50–80",
+        "checklist": [
+          "Börja med en hälsning, t.ex. ”Hej …” eller ”Hej Anna,”.",
+          "Använd ”eftersom” för att förklara varför du stannar hemma.",
+          "Skriv neutralt: ett slangord som [[däckad|helt slut, sjuk|slang]] passar i ett sms till en vän, men inte i ett meddelande till chefen.",
+          "Avsluta med att säga när du hör av dig igen."
+        ],
+        "model": "Hej Anna! Jag kan tyvärr inte komma till jobbet i morgon, eftersom jag har feber och ont i kroppen. Jag tror att det är influensa. Jag stannar hemma tills jag är frisk, så att jag inte smittar någon. Rapporten är nästan klar och ligger i den gemensamma mappen. Jag hör av mig igen på torsdag och berättar hur jag mår. Vänliga hälsningar, Sam"
+      }
+    },
+    "tala": {
+      "title": "Prata om influensan",
+      "intro": "Läs meningarna högt och svara på frågorna med hela meningar.",
+      "tasks": [
+        {
+          "type": "read",
+          "text": "Influensan har kommit tidigt i år."
+        },
+        {
+          "type": "read",
+          "text": "Toppen brukar komma under julhelgen."
+        },
+        {
+          "type": "read",
+          "text": "Influensa A dominerar än så länge."
+        },
+        {
+          "type": "read",
+          "text": "Vaccinet skyddar mot tre sorters influensavirus."
+        },
+        {
+          "type": "read",
+          "text": "Stanna hemma när du är sjuk."
+        },
+        {
+          "type": "read",
+          "text": "Jag tar det säkra före det osäkra."
+        },
+        {
+          "type": "respond",
+          "q": "Varför handlar nyheterna om influensan just nu?",
+          "hint": "Börja med ”Den har …”.",
+          "keywords": [
+            [
+              "tidig",
+              "börjat",
+              "kommit",
+              "startat"
+            ]
+          ],
+          "model": "Den har kommit tidigt i år."
+        },
+        {
+          "type": "respond",
+          "q": "Vad är rådet om man blir sjuk?",
+          "hint": "Använd orden ”stanna” och ”hemma”.",
+          "keywords": [
+            [
+              "stanna",
+              "vara"
+            ],
+            [
+              "hemma"
+            ]
+          ],
+          "model": "Man ska stanna hemma när man är sjuk."
+        },
+        {
+          "type": "respond",
+          "q": "Vilka uppmanas att vaccinera sig?",
+          "hint": "Nämn en grupp människor.",
+          "keywords": [
+            [
+              "risk",
+              "äldre"
+            ]
+          ],
+          "model": "Personer i riskgrupper, till exempel äldre."
+        },
+        {
+          "type": "respond",
+          "q": "Vad gör du när du blir förkyld?",
+          "hint": "Börja med ”Jag …” och ett verb som stannar, vilar, sover eller dricker.",
+          "keywords": [
+            [
+              "jag"
+            ],
+            [
+              "stannar",
+              "vilar",
+              "sover",
+              "dricker",
+              "tar",
+              "går"
+            ]
+          ],
+          "model": "Jag stannar hemma och vilar."
+        }
+      ]
+    }
+  }
+}
