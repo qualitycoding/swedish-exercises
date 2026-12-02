@@ -1,0 +1,461 @@
+{
+  "id": "sverigeid-20261202",
+  "title": "SverigeID – statens nya e-legitimation",
+  "short": "SverigeID",
+  "dateLabel": "2 december 2026",
+  "level": "B1–B2",
+  "summary": "Den 1 december började Polisen utfärda SverigeID, en statlig e-legitimation. Samma dag började en lag gälla som säger att kommuner och regioner måste godta fler e-legitimationer än BankID.",
+  "sources": [
+    {
+      "title": "SVT Nyheter Småland: Nu lanseras Sveriges nya e-legitimation – kommer bara fungera hos polisen (27 november 2026)",
+      "url": "https://www.svt.se/nyheter/lokalt/smaland/polisen-borjar-utfarda-digitalt-sverigeid-men-anvandningen-ar-begransad"
+    },
+    {
+      "title": "Finanstid: SverigeID lanseras i dag – så skaffar du statens nya e-legitimation (1 december 2026)",
+      "url": "https://finanstid.se/sverigeid-lanseras-1-december-2026-sa-fungerar-det"
+    },
+    {
+      "title": "Finanstid: Ny lag i dag: kommuner och vård måste godta fler e-legitimationer än BankID (1 december 2026)",
+      "url": "https://finanstid.se/ny-lag-e-legitimation-1-december-2026-bankid"
+    },
+    {
+      "title": "Metro Mode: Ny lag om e-legitimation gäller nu – inte bara BankID längre (2 december 2026)",
+      "url": "https://metromode.se/tech/ny-lag-om-e-legitimation-galler-nu-inte-bara-bankid-langre/"
+    },
+    {
+      "title": "Säkerhetsvärlden: Riksdagen kräver fler e-legitimationer hos offentliga aktörer (17 juni 2026)",
+      "url": "https://sakerhetsvarlden.se/riksdagen-kraver-fler-e-legitimationer-hos-offentliga-aktorer/"
+    },
+    {
+      "title": "Svenskar i Världen: Statlig e-legitimation införs 1 december 2026 (8 juli 2026)",
+      "url": "https://www.sviv.se/blog/2026/07/statlig-e-legitimation-infors-1-december-2026/"
+    }
+  ],
+  "exercises": {
+    "lasa": {
+      "title": "Ett nytt sätt att visa vem du är",
+      "intro": "Läs texten. Tryck på de understrukna orden för förklaringar. Svara sedan på frågorna.",
+      "text": [
+        "Tisdagen den 1 december lanserade Polisen SverigeID, en ny [[e-legitimation|ett digitalt sätt att visa vem man är på nätet]] som staten står bakom. Samma dag började en ny lag gälla. Den säger att kommuner och regioner måste [[godta|acceptera, säga ja till]] fler e-legitimationer än BankID när privatpersoner loggar in i deras e-tjänster. Riksdagen fattade beslutet i juni.",
+        "SverigeID har den högsta [[säkerhetsnivån|hur säker en lösning är, mätt på en skala]], och tanken är att den ska kunna användas även i andra EU-länder. Den kan skaffas av svenska medborgare och av personer som är [[folkbokförda|registrerade som boende i landet]] i Sverige. Man måste ha fyllt nio år eller fylla nio under året.",
+        "Svenska medborgare ansöker om SverigeID samtidigt som de beställer ett nytt nationellt id-kort hos Polisen. Ett id-kort som har [[utfärdats|tagits fram och lämnats ut av en myndighet]] före den 1 december fungerar inte. E-legitimationen används sedan i en app i mobilen.",
+        "Än så länge går det bara att använda SverigeID för att logga in i Polisens egna e-tjänster. Fler tjänster ska komma senare, men det är inte bestämt vilka. Många kommuner och regioner behöver också tid för att ändra sina inloggningar. Myndigheten för digital förvaltning, Digg, har föreslagit [[övergångsperioder|tid att ställa om innan en regel gäller fullt ut]] på tre, sex eller nio månader.",
+        "BankID finns kvar, och den som använder det behöver inte göra något. Ett syfte med reformen är att samhället inte ska vara [[beroende|inte kunna klara sig utan något]] av ett enda företags lösning. Ett annat är att Sverige ska uppfylla EU:s krav på e-legitimation.",
+        "Så kan det låta i fikarummet (påhittat exempel): – Har du hört talas om SverigeID? – Ja, men jag [[fixar|ordnar, skaffar|vardagligt]] det inte än. Det [[funkar|fungerar|vardagligt]] ju bara hos Polisen. – Visst, men sen blir det säkert [[sjukt|väldigt, mycket|slang]] smidigt. – Kanske. Jag måste ändå förnya mitt [[leg|legitimation, id-kort|vardagligt]] i vår. – Då kan du ta båda på en gång! – Bra idé. Det är aldrig fel att [[inte lägga alla ägg i samma korg|inte satsa allt på en enda sak|idiom]]. – Precis. Om BankID [[krånglar|inte fungerar som det ska|vardagligt]] har man något annat. – Fast min mamma tycker att det redan är [[snårigt|krångligt och svårt att förstå|vardagligt]] med alla appar."
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "När lanserades SverigeID?",
+          "options": [
+            "I juni",
+            "Tisdagen den 1 december",
+            "På nyårsdagen",
+            "Den 1 november"
+          ],
+          "answer": 1,
+          "explain": "Polisen lanserade SverigeID tisdagen den 1 december."
+        },
+        {
+          "type": "mc",
+          "q": "Vem utfärdar SverigeID?",
+          "options": [
+            "Skatteverket",
+            "En bank",
+            "Polisen",
+            "Kommunen"
+          ],
+          "answer": 2,
+          "explain": "Det är Polisen som utfärdar SverigeID."
+        },
+        {
+          "type": "tf",
+          "q": "Enligt den nya lagen får kommuner och regioner bara använda BankID.",
+          "answer": false,
+          "explain": "Tvärtom: de måste godta fler e-legitimationer än BankID."
+        },
+        {
+          "type": "mc",
+          "q": "Från vilken ålder kan man få SverigeID?",
+          "options": [
+            "Från arton år",
+            "Från femton år",
+            "Från sex år",
+            "Från det år man fyller nio"
+          ],
+          "answer": 3,
+          "explain": "Man måste ha fyllt nio år eller fylla nio under året."
+        },
+        {
+          "type": "tf",
+          "q": "Ett id-kort som utfärdades förra året fungerar med SverigeID.",
+          "answer": false,
+          "explain": "Id-kort som utfärdats före den 1 december fungerar inte."
+        },
+        {
+          "type": "mc",
+          "q": "Var kan man använda SverigeID än så länge?",
+          "options": [
+            "Bara i Polisens egna e-tjänster",
+            "I alla banker",
+            "I alla butiker",
+            "Hos alla kommuner"
+          ],
+          "answer": 0,
+          "explain": "Än så länge fungerar den bara i Polisens egna e-tjänster."
+        },
+        {
+          "type": "tf",
+          "q": "Den som har BankID måste byta till SverigeID.",
+          "answer": false,
+          "explain": "BankID finns kvar, och man behöver inte göra något."
+        },
+        {
+          "type": "mc",
+          "q": "Vad är ett syfte med reformen?",
+          "options": [
+            "Att id-kort ska bli gratis",
+            "Att samhället inte ska vara beroende av ett enda företags lösning",
+            "Att alla appar ska tas bort",
+            "Att färre ska använda nätet"
+          ],
+          "answer": 1,
+          "explain": "Samhället ska inte vara beroende av ett enda företags lösning."
+        },
+        {
+          "type": "mc",
+          "q": "I fikarummet: vad betyder ”sjukt smidigt”?",
+          "options": [
+            "Inte alls smidigt",
+            "Smidigt men farligt",
+            "Väldigt smidigt",
+            "Smidigt för den som är sjuk"
+          ],
+          "answer": 2,
+          "explain": "”Sjukt” är slang för väldigt eller mycket."
+        },
+        {
+          "type": "mc",
+          "q": "Vad betyder ”inte lägga alla ägg i samma korg”?",
+          "options": [
+            "Att inte satsa allt på en enda sak",
+            "Att handla mat på rea",
+            "Att laga frukost",
+            "Att spara alla pengar på banken"
+          ],
+          "answer": 0,
+          "explain": "Ett idiom: man sprider riskerna och har fler än ett alternativ."
+        }
+      ]
+    },
+    "lyssna": {
+      "title": "Vardagskollen: SverigeID",
+      "intro": "Lyssna på inslaget. Spela gärna upp en del i taget. Inslaget är skrivet för övningen och läses upp av webbläsarens röst.",
+      "vocab": [
+        "[[utfärda|ta fram och lämna ut ett officiellt dokument]]",
+        "[[ansöker|ber officiellt om något, till exempel ett id-kort]]",
+        "[[stegvis|lite i taget]]"
+      ],
+      "script": [
+        "Hej och välkommen till Vardagskollen! I dag handlar det om SverigeID, statens nya e-legitimation.",
+        "Den första december började Polisen utfärda SverigeID. Samma dag kom en ny lag. Kommuner och regioner måste nu godta fler e-legitimationer än BankID i sina e-tjänster.",
+        "SverigeID har den högsta säkerhetsnivån. Svenska medborgare och personer som är folkbokförda i Sverige kan skaffa den, från det år man fyller nio.",
+        "Är du svensk medborgare ansöker du samtidigt som du beställer ett nytt id-kort hos Polisen. Äldre id-kort fungerar inte. Sedan använder du e-legitimationen i en app i mobilen.",
+        "Men än så länge kan du bara logga in i Polisens egna e-tjänster. Fler tjänster ska komma senare. Många kommuner och regioner behöver tid för att ändra sina inloggningar, så förändringen kommer stegvis.",
+        "Och BankID då? Det finns kvar, och du behöver inte göra något med det. Det var allt för i dag. Hej då!"
+      ],
+      "questions": [
+        {
+          "type": "mc",
+          "q": "Vad heter programmet?",
+          "options": [
+            "Hälsominuten",
+            "Vardagskollen",
+            "Sportkollen",
+            "Ekot"
+          ],
+          "answer": 1,
+          "explain": "Programmet heter Vardagskollen."
+        },
+        {
+          "type": "mc",
+          "q": "När började Polisen utfärda SverigeID?",
+          "options": [
+            "Den första juni",
+            "På nyårsafton",
+            "Den första december",
+            "I augusti"
+          ],
+          "answer": 2,
+          "explain": "Den första december."
+        },
+        {
+          "type": "tf",
+          "q": "Kommuner och regioner måste nu godta fler e-legitimationer än BankID.",
+          "answer": true,
+          "explain": "Ja, det säger den nya lagen."
+        },
+        {
+          "type": "mc",
+          "q": "Vem kan skaffa SverigeID?",
+          "options": [
+            "Bara pensionärer",
+            "Svenska medborgare och personer som är folkbokförda i Sverige",
+            "Bara turister",
+            "Bara företag"
+          ],
+          "answer": 1,
+          "explain": "Svenska medborgare och personer som är folkbokförda i Sverige."
+        },
+        {
+          "type": "tf",
+          "q": "Man kan använda sitt gamla id-kort.",
+          "answer": false,
+          "explain": "Äldre id-kort fungerar inte."
+        },
+        {
+          "type": "mc",
+          "q": "Var använder man e-legitimationen?",
+          "options": [
+            "I en app i mobilen",
+            "På ett papper",
+            "I en bankomat",
+            "I ett brev"
+          ],
+          "answer": 0,
+          "explain": "I en app i mobilen."
+        },
+        {
+          "type": "tf",
+          "q": "Just nu kan man logga in hos alla myndigheter med SverigeID.",
+          "answer": false,
+          "explain": "Än så länge bara i Polisens egna e-tjänster."
+        },
+        {
+          "type": "tf",
+          "q": "BankID finns kvar.",
+          "answer": true,
+          "explain": "Ja, och man behöver inte göra något med det."
+        },
+        {
+          "type": "dictation",
+          "text": "Fler tjänster ska komma senare."
+        },
+        {
+          "type": "dictation",
+          "text": "Du behöver inte göra något med ditt BankID."
+        }
+      ]
+    },
+    "skriva": {
+      "title": "Skriv om e-legitimation",
+      "intro": "Böj orden, bygg meningar och översätt. Tänk på verbformerna och ordföljden.",
+      "tasks": [
+        {
+          "type": "gap",
+          "q": "Polisen ___ (lansera) SverigeID den första december.",
+          "hint": "Preteritum (dåtid).",
+          "accept": [
+            "lanserade"
+          ],
+          "explain": "lansera – lanserade – har lanserat"
+        },
+        {
+          "type": "gap",
+          "q": "Den nya lagen har ___ (börja) gälla.",
+          "hint": "Supinum.",
+          "accept": [
+            "börjat"
+          ],
+          "explain": "börja – började – har börjat"
+        },
+        {
+          "type": "gap",
+          "q": "SverigeID har den ___ (hög) säkerhetsnivån.",
+          "hint": "Superlativ, bestämd form.",
+          "accept": [
+            "högsta"
+          ],
+          "explain": "hög – högre – högst – den högsta"
+        },
+        {
+          "type": "gap",
+          "q": "Många ___ (kommun) behöver mer tid.",
+          "hint": "Plural.",
+          "accept": [
+            "kommuner"
+          ],
+          "explain": "en kommun – två kommuner"
+        },
+        {
+          "type": "order",
+          "en": "Today you can only use it at the police.",
+          "accept": [
+            "I dag kan man bara använda den hos Polisen."
+          ],
+          "explain": "Tidsuttryck först → verbet på plats två (V2)."
+        },
+        {
+          "type": "order",
+          "en": "Later more services will come.",
+          "accept": [
+            "Senare ska fler tjänster komma."
+          ],
+          "explain": "Tidsuttryck först → verbet före subjektet."
+        },
+        {
+          "type": "order",
+          "en": "BankID is still there.",
+          "accept": [
+            "BankID finns fortfarande kvar."
+          ],
+          "explain": "Subjekt – verb – adverb – partikel."
+        },
+        {
+          "type": "translate",
+          "en": "The new law applies from the first of December.",
+          "keywords": [
+            [
+              "lag"
+            ],
+            [
+              "gäll"
+            ],
+            [
+              "december"
+            ]
+          ],
+          "model": "Den nya lagen gäller från den första december."
+        },
+        {
+          "type": "translate",
+          "en": "I need a new ID card.",
+          "keywords": [
+            [
+              "behöv"
+            ],
+            [
+              "ny"
+            ],
+            [
+              "id",
+              "legitimation",
+              "leg"
+            ]
+          ],
+          "model": "Jag behöver ett nytt id-kort."
+        },
+        {
+          "type": "translate",
+          "en": "You do not need to do anything.",
+          "keywords": [
+            [
+              "behöv"
+            ],
+            [
+              "inte"
+            ],
+            [
+              "göra"
+            ]
+          ],
+          "model": "Du behöver inte göra något."
+        }
+      ],
+      "free": {
+        "prompt": "En vän har hört talas om SverigeID men förstår inte vad det är. Skriv ett meddelande (50–80 ord) där du förklarar vad SverigeID är, hur man skaffar det och vad det kan användas till just nu.",
+        "words": "50–80",
+        "checklist": [
+          "Börja med en hälsning, t.ex. ”Hej!” eller ”Hej Kim,”.",
+          "Använd ”men” eller ”än så länge” för att säga vad som inte fungerar ännu.",
+          "Tänk på registret: [[sjukt|väldigt|slang]] smidigt passar i ett sms till en vän, men inte i ett mejl till kommunen.",
+          "Avsluta med en fråga eller ett tips till din vän."
+        ],
+        "model": "Hej Kim! SverigeID är en ny e-legitimation som staten står bakom. Polisen började utfärda den den första december. Man ansöker samtidigt som man beställer ett nytt id-kort, och sedan använder man den i en app i mobilen. Än så länge kan man bara logga in hos Polisen, men fler tjänster ska komma senare. Ditt BankID finns kvar, så du behöver inte göra något. Ska du förnya ditt id-kort snart? Kram, Sam"
+      }
+    },
+    "tala": {
+      "title": "Prata om SverigeID",
+      "intro": "Läs meningarna högt och svara på frågorna med hela meningar.",
+      "tasks": [
+        {
+          "type": "read",
+          "text": "SverigeID är statens nya e-legitimation."
+        },
+        {
+          "type": "read",
+          "text": "Polisen började utfärda den i december."
+        },
+        {
+          "type": "read",
+          "text": "Kommunerna måste godta fler e-legitimationer."
+        },
+        {
+          "type": "read",
+          "text": "Äldre id-kort fungerar inte."
+        },
+        {
+          "type": "read",
+          "text": "Fler tjänster ska komma senare."
+        },
+        {
+          "type": "read",
+          "text": "Man ska inte lägga alla ägg i samma korg."
+        },
+        {
+          "type": "respond",
+          "q": "Vem utfärdar SverigeID?",
+          "hint": "Börja med ”Det är …”.",
+          "keywords": [
+            [
+              "polis"
+            ]
+          ],
+          "model": "Det är Polisen som utfärdar SverigeID."
+        },
+        {
+          "type": "respond",
+          "q": "Vad måste kommuner och regioner göra enligt den nya lagen?",
+          "hint": "Använd verbet ”godta” eller ”acceptera”.",
+          "keywords": [
+            [
+              "godta",
+              "accepter"
+            ],
+            [
+              "fler",
+              "flera",
+              "andra"
+            ]
+          ],
+          "model": "De måste godta fler e-legitimationer än BankID."
+        },
+        {
+          "type": "respond",
+          "q": "Hur gammal måste man vara för att få SverigeID?",
+          "hint": "Nämn en ålder med bokstäver.",
+          "keywords": [
+            [
+              "nio"
+            ]
+          ],
+          "model": "Man måste fylla nio år under året."
+        },
+        {
+          "type": "respond",
+          "q": "Hur loggar du in när du använder e-tjänster?",
+          "hint": "Börja med ”Jag loggar in med …”.",
+          "keywords": [
+            [
+              "jag"
+            ],
+            [
+              "logga"
+            ]
+          ],
+          "model": "Jag loggar in med BankID i mobilen."
+        }
+      ]
+    }
+  }
+}
